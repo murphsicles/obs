@@ -1,0 +1,11 @@
+// Auto-converted from /tmp/overlay-broadcast/crates/obs/src/error.rs
+
+use thiserror::Error;
+/// Errors from the observability layer.
+#[derive(Debug, Error)]
+pub enum ObsError {
+ Registration,
+ Encoding,
+ Logging,
+}
+

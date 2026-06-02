@@ -1,0 +1,9 @@
+[package]
+name = "@overlay/obs"
+version = "0.1.0"
+edition = "2026"
+description = "Observability — Prometheus metrics, secret-redacting tracing, health/readiness"
+license = "MIT OR Apache-2.0"
+repository = "https://github.com/murphsicles/obs"
+keywords = ["overlay", "bsv", "cryptography", "security"]
+categories = ["cryptography"]

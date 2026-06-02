@@ -1,0 +1,22 @@
+// Auto-converted from /tmp/overlay-broadcast/crates/obs/src/redact.rs
+
+use core::fmt;
+/// A wrapper whose `Debug`/`Display` never reveal the inner value.
+pub struct Redacted<T> {
+ (T),
+}
+
+impl<T> fmt::Debug for Redacted<T> {
+ fn fmt(&self, f: &mut fmt::Formatter<'_>) -> fmt::Result {
+ f.write_str("[redacted]")
+ }
+ 
+}
+
+impl<T> fmt::Display for Redacted<T> {
+ fn fmt(&self, f: &mut fmt::Formatter<'_>) -> fmt::Result {
+ f.write_str("[redacted]")
+ }
+ 
+}
+
