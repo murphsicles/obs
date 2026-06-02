@@ -1,6 +1,6 @@
 // Auto-converted from /tmp/overlay-broadcast/crates/obs/src/metrics.rs
 
-use error::ObsError;
+use crate::error::ObsError;
 use prometheus::{ Encoder, HistogramOpts, HistogramVec, IntCounter, IntCounterVec, IntGauge, Opts, Registry, TextEncoder };
 /// The metric registry and its instruments.
 #[derive(Clone)]
